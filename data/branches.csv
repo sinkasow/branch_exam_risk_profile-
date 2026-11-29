@@ -1,0 +1,11 @@
+branch_id,region,complaints,exam_findings,regulatory_incidents,rep_turnover,remediation
+BR001,East,40,80,60,20,50
+BR002,West,10,20,0,15,10
+BR003,South,80,90,100,60,80
+BR004,North,30,40,20,50,30
+BR005,East,60,70,50,40,60
+BR006,West,0,0,0,0,0
+BR007,South,100,100,100,100,100
+BR008,North,25,25,25,25,25
+BR009,East,50,50,50,50,50
+BR010,West,75,75,75,75,75
