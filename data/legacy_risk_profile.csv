@@ -1,0 +1,11 @@
+branch_id,risk_score,risk_category
+BR001,55.00,High
+BR002,11.25,Low
+BR003,85.00,Critical
+BR004,33.50,Moderate
+BR005,57.50,High
+BR006,0.00,Low
+BR007,100.00,Critical
+BR008,25.00,Moderate
+BR009,50.00,High
+BR010,75.00,Critical
